@@ -24,6 +24,7 @@ export class Notification {
   public priority?: number
   public owner_id?: string
   public external_id?: string
+  public pinned_until?: Date
   public created_at?: Date
   public updated_at?: Date
 
